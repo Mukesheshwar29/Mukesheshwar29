@@ -51,22 +51,23 @@ mindset: Understand what happens underneath the abstraction
 
 ## `> git stats`
 
-<div align="center">
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Mukesheshwar29&theme=tokyonight&hide_border=true" width="98%" alt="Contribution streak" />
+</p>
 
-<img src="https://github-stats-extended.vercel.app/api?username=Mukesheshwar29&show_icons=true&theme=transparent&hide_border=true&title_color=22D3EE&icon_color=22D3EE&text_color=94a3b8" height="170" alt="GitHub stats" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=Mukesheshwar29&layout=compact&theme=transparent&hide_border=true&title_color=22D3EE&text_color=94a3b8" height="170" alt="Top languages" />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mukesheshwar29&theme=tokyonight" width="49%" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mukesheshwar29&theme=tokyonight&utcOffset=5.5" width="49%" alt="Productive hours" />
+</p>
 
-<img src="https://streak-stats.demolab.com?user=Mukesheshwar29&theme=transparent&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideNums=94a3b8&sideLabels=94a3b8&currStreakNum=94a3b8&dates=64748b" alt="Contribution streak" />
-<br>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mukesheshwar29&theme=tokyonight" width="49%" alt="Languages by repository" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mukesheshwar29&theme=tokyonight" width="49%" alt="Languages by commit" />
+</p>
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mukesheshwar29&bg_color=0f172a&color=94a3b8&line=22d3ee&point=ffffff&area=true&area_color=1e3a8a&hide_border=true" width="100%" alt="Activity in the last 31 days" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mukesheshwar29&theme=tokyonight" width="100%" alt="Profile summary" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mukesheshwar29&theme=tokyonight" width="49%" alt="Languages by commit" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mukesheshwar29&theme=tokyonight&utcOffset=5.5" width="49%" alt="Productive hours" />
-
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mukesheshwar29&theme=tokyo-night&area=true&hide_border=true" width="98%" alt="Activity in the last 31 days" />
+</p>
 
 ## `> cat learning.md`
 
