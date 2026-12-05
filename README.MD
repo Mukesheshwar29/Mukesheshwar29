@@ -206,16 +206,20 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    X([Learning Now]) --> L[LLM Engineering]
-    X --> B[Backend Engineering]
-    L --> L1[RAG and Agentic Workflows]
-    L --> L2[LangGraph and Tool Calling]
-    L --> L3[Structured Outputs]
-    L --> L4[Prompting and Evaluation]
-    B --> B1[Distributed Systems]
-    B --> B2[API and System Design]
-    B --> B3[Database Internals]
-    B --> B4[Caching and Message Queues]
+    X([Learning Now]) --> A[AI Tools]
+    X --> B[Core Backend]
+    X --> F[Frontend and SDE]
+    A --> A1[LangChain and LangGraph]
+    A --> A2[Hugging Face and Ollama]
+    A --> A3[MCP and AI Coding Assistants]
+    B --> B1[API and System Design]
+    B --> B2[Database Internals]
+    B --> B3[Redis Caching and Message Queues]
+    B --> B4[Distributed Systems]
+    F --> F1[React and TypeScript]
+    F --> F2[Next.js and Tailwind CSS]
+    F --> F3[DSA, OOP and Design Patterns]
+    F --> F4[Testing, Docker and CI/CD]
 ```
 
 ---
