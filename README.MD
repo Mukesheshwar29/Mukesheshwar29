@@ -17,21 +17,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=1800&pause=2500&color=22D3EE&background=0D1117&multiline=true&width=720&height=220&lines=%24+whoami;%3E+Mukkesh+Kannan+%7C+Software+Development+Engineer;%24+cat+focus.txt;%3E+Backend+%7C+Full-Stack+%7C+System+Design;%24+cat+stack.txt;%3E+Python+%7C+Java+%7C+TypeScript+%7C+Django+%7C+FastAPI+%7C+React;%24+echo+%24MINDSET;%3E+Understand+what+happens+underneath" width="100%" alt="Mukkesh Kannan, Software Development Engineer. Focus: backend, full-stack and system design. Stack: Python, Java, TypeScript, Django, FastAPI, React." />
 </p>
 
-```mermaid
-flowchart LR
-    A(["💡 IDEA"]) ==> B(["📐 DESIGN"]) ==> C(["💻 BUILD"]) ==> D(["🧪 TEST"]) ==> E(["🚀 SHIP"])
-    E -. iterate .-> A
-    classDef idea fill:#7c3aed,stroke:#c4b5fd,color:#fff,stroke-width:2px
-    classDef design fill:#2563eb,stroke:#93c5fd,color:#fff,stroke-width:2px
-    classDef build fill:#0891b2,stroke:#67e8f9,color:#fff,stroke-width:2px
-    classDef test fill:#059669,stroke:#6ee7b7,color:#fff,stroke-width:2px
-    classDef ship fill:#ea580c,stroke:#fdba74,color:#fff,stroke-width:2px
-    class A idea
-    class B design
-    class C build
-    class D test
-    class E ship
-```
 <table align="center">
   <tr>
     <td align="center" width="160">💡<br/><b>IDEA</b><br/><sub>Understand</sub></td>
