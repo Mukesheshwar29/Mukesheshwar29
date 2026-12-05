@@ -71,13 +71,39 @@ mindset: Understand what happens underneath the abstraction
 
 ## `> cat learning.md`
 
-| 🤖 AI Tools | ⚙️ Core Backend | 🌐 Frontend & SDE |
-|:--|:--|:--|
-| LangChain & LangGraph | API & System Design | React & TypeScript |
-| Hugging Face | Database Internals | Next.js & Tailwind CSS |
-| Ollama | Redis Caching | DSA & OOP |
-| MCP | Message Queues | Design Patterns & Testing |
-| AI Coding Assistants | Distributed Systems | Docker & CI/CD |
+<div align="center">
+
+### 🤖 AI Tools
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-5A45FF?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![AI Coding Assistants](https://img.shields.io/badge/AI_Coding_Assistants-0891B2?style=for-the-badge)
+
+### ⚙️ Core Backend
+
+![API Design](https://img.shields.io/badge/API_Design-1E3A8A?style=for-the-badge&logo=fastapi&logoColor=white)
+![System Design](https://img.shields.io/badge/System_Design-334155?style=for-the-badge)
+![Database Internals](https://img.shields.io/badge/Database_Internals-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis_Caching-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Message Queues](https://img.shields.io/badge/Message_Queues-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-0F766E?style=for-the-badge)
+
+### 🌐 Frontend & SDE
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![DSA and OOP](https://img.shields.io/badge/DSA_%26_OOP-7C3AED?style=for-the-badge)
+![Design Patterns](https://img.shields.io/badge/Design_Patterns-BE185D?style=for-the-badge)
+![Testing](https://img.shields.io/badge/Testing-15803D?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+</div>
 
 <div align="center">
 
