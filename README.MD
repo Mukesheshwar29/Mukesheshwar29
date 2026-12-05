@@ -1,4 +1,6 @@
+<div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=header&reversal=false&text=Mukesh+Kannan+T&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=twinkling&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60"/>
+</div>
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=I+build+AI-powered+backend+systems;RAG+%7C+LLM+Orchestration+%7C+Computer+Vision;From+prototype+to+production" alt="What I do" />
