@@ -32,7 +32,15 @@ flowchart LR
     class D test
     class E ship
 ```
-
+<table align="center">
+  <tr>
+    <td align="center" width="160">💡<br/><b>IDEA</b><br/><sub>Understand</sub></td>
+    <td align="center" width="160">📐<br/><b>DESIGN</b><br/><sub>Architect</sub></td>
+    <td align="center" width="160">💻<br/><b>BUILD</b><br/><sub>Develop</sub></td>
+    <td align="center" width="160">🧪<br/><b>TEST</b><br/><sub>Validate</sub></td>
+    <td align="center" width="160">🚀<br/><b>SHIP</b><br/><sub>Deploy</sub></td>
+  </tr>
+</table>
 <p align="center">
   <img src="https://img.shields.io/badge/BACKEND-APIs_%26_Services-2563eb?style=for-the-badge&labelColor=0D1117" alt="Backend: APIs and services" />
   <img src="https://img.shields.io/badge/FULL--STACK-Web_Apps-0891b2?style=for-the-badge&labelColor=0D1117" alt="Full-stack: web apps" />
