@@ -1,0 +1,80 @@
+"""Draw profile/active-days.svg from the GitHub contribution calendar."""
+import json
+import os
+import urllib.request
+from collections import OrderedDict
+from datetime import date
+
+QUERY = """query($login: String!) {
+  user(login: $login) {
+    contributionsCollection {
+      contributionCalendar {
+        totalContributions
+        weeks { contributionDays { date contributionCount } }
+      }
+    }
+  }
+}"""
+
+
+def fetch(login, token):
+    body = json.dumps({"query": QUERY, "variables": {"login": login}}).encode()
+    request = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=body,
+        headers={"Authorization": f"bearer {token}", "User-Agent": "active-days"},
+    )
+    with urllib.request.urlopen(request, timeout=30) as response:
+        result = json.load(response)
+    if "errors" in result:
+        raise SystemExit(result["errors"])
+    return result["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+
+
+def render(calendar):
+    days = [d for w in calendar["weeks"] for d in w["contributionDays"]]
+    active = [d for d in days if d["contributionCount"] > 0]
+    months = OrderedDict()
+    weekdays = [0] * 7
+    for d in days:
+        months.setdefault(d["date"][:7], 0)
+    for d in active:
+        months[d["date"][:7]] += 1
+        weekdays[date.fromisoformat(d["date"]).weekday()] += d["contributionCount"]
+
+    names = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+    busiest = names[weekdays.index(max(weekdays))] if active else "-"
+    rate = round(100 * len(active) / len(days)) if days else 0
+    shown = list(months.items())[-12:]
+
+    tiles = [
+        (str(len(active)), "Active days"),
+        (f"{rate}%", "Days active"),
+        (str(calendar["totalContributions"]), "Contributions"),
+        (busiest, "Busiest weekday"),
+    ]
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" '
+        'font-family="Segoe UI, Ubuntu, sans-serif">',
+        '<rect width="800" height="300" rx="10" fill="#1a1b27"/>',
+    ]
+    for i, (value, label) in enumerate(tiles):
+        x = 100 + i * 200
+        parts.append(f'<text x="{x}" y="48" text-anchor="middle" font-size="26" font-weight="700" fill="#70a5fd">{value}</text>')
+        parts.append(f'<text x="{x}" y="70" text-anchor="middle" font-size="13" fill="#38bdae">{label} (1 yr)</text>')
+    for i, (month, count) in enumerate(shown):
+        x = 40 + i * 61
+        height = round(140 * count / 31)
+        label = date.fromisoformat(month + "-01").strftime("%b")
+        parts.append(f'<rect x="{x}" y="{260 - height}" width="40" height="{height}" rx="4" fill="#bf91f3"/>')
+        parts.append(f'<text x="{x + 20}" y="{252 - height}" text-anchor="middle" font-size="12" fill="#c0caf5">{count}</text>')
+        parts.append(f'<text x="{x + 20}" y="280" text-anchor="middle" font-size="12" fill="#c0caf5">{label}</text>')
+    parts.append("</svg>")
+    return "\n".join(parts)
+
+
+if __name__ == "__main__":
+    svg = render(fetch(os.environ["USERNAME"], os.environ["GITHUB_TOKEN"]))
+    os.makedirs("profile", exist_ok=True)
+    with open("profile/active-days.svg", "w", encoding="utf-8") as handle:
+        handle.write(svg)
