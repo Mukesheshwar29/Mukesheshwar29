@@ -13,37 +13,31 @@
 
 ## `> whoami`
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=1800&pause=2500&color=22D3EE&background=0D1117&multiline=true&width=720&height=220&lines=%24+whoami;%3E+Mukkesh+Kannan+%7C+Software+Development+Engineer;%24+cat+focus.txt;%3E+Backend+%7C+Full-Stack+%7C+System+Design;%24+cat+stack.txt;%3E+Python+%7C+Java+%7C+TypeScript+%7C+Django+%7C+FastAPI+%7C+React;%24+echo+%24MINDSET;%3E+Understand+what+happens+underneath" width="100%" alt="Mukkesh Kannan, Software Development Engineer. Focus: backend, full-stack and system design. Stack: Python, Java, TypeScript, Django, FastAPI, React." />
+</p>
 
-### 👨‍💻 Software Development Engineer
-**I design backends, build full-stack applications and dig into how systems work.**
+```mermaid
+flowchart LR
+    A(["💡 IDEA"]) ==> B(["📐 DESIGN"]) ==> C(["💻 BUILD"]) ==> D(["🧪 TEST"]) ==> E(["🚀 SHIP"])
+    E -. iterate .-> A
+    classDef idea fill:#7c3aed,stroke:#c4b5fd,color:#fff,stroke-width:2px
+    classDef design fill:#2563eb,stroke:#93c5fd,color:#fff,stroke-width:2px
+    classDef build fill:#0891b2,stroke:#67e8f9,color:#fff,stroke-width:2px
+    classDef test fill:#059669,stroke:#6ee7b7,color:#fff,stroke-width:2px
+    classDef ship fill:#ea580c,stroke:#fdba74,color:#fff,stroke-width:2px
+    class A idea
+    class B design
+    class C build
+    class D test
+    class E ship
+```
 
-</div>
-
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🏗️ What I Build</h3>
-      <p align="center">Backend services and REST APIs<br/>Full-stack web applications<br/>AI-powered products</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🧰 My Toolbox</h3>
-      <p align="center">Python · Java · TypeScript · C++<br/>Django · FastAPI · Spring · React<br/>PostgreSQL · MongoDB · Redis</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🧠 Core Strengths</h3>
-      <p align="center">Data Structures & Algorithms<br/>Object-Oriented Programming<br/>System Design & Databases</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🚀 How I Ship</h3>
-      <p align="center">Git & GitHub Actions<br/>Docker & Linux<br/>AWS</p>
-    </td>
-  </tr>
-</table>
-
-<p align="center"><i>From idea → design → code → production</i></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/BACKEND-APIs_%26_Services-2563eb?style=for-the-badge&labelColor=0D1117" alt="Backend: APIs and services" />
+  <img src="https://img.shields.io/badge/FULL--STACK-Web_Apps-0891b2?style=for-the-badge&labelColor=0D1117" alt="Full-stack: web apps" />
+  <img src="https://img.shields.io/badge/CORE-DSA_%7C_OOP_%7C_System_Design-7c3aed?style=for-the-badge&labelColor=0D1117" alt="Core: DSA, OOP, system design" />
+</p>
 
 ## `> tech --stack`
 
