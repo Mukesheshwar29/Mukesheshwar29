@@ -1,5 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=220&section=header&text=Mukkesh%20Kannan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%20%26%20Data%20Science%20%7C%20Backend%20%7C%20AI%20Systems&descSize=18&descAlignY=58" width="100%" alt="Mukkesh Kannan" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=header&reversal=false&text=Mukesh+Kannan+T&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=twinkling&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60"/>
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=I+build+AI-powered+backend+systems;RAG+%7C+LLM+Orchestration+%7C+Computer+Vision;From+prototype+to+production" alt="What I do" />
@@ -84,5 +83,3 @@ mindset: Understand what happens underneath the abstraction
 **Build. Break. Understand. Rebuild.**
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=header&reversal=false&text=Mukesh+Kannan+T&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=twinkling&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60"/>
