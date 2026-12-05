@@ -57,6 +57,7 @@ mindset: Understand what happens underneath the abstraction
 <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Mukesheshwar29&layout=compact&theme=transparent&hide_border=true&title_color=22D3EE&text_color=94a3b8" height="170" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=Mukesheshwar29&theme=transparent&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideNums=94a3b8&sideLabels=94a3b8&currStreakNum=94a3b8&dates=64748b" alt="Contribution streak" />
+<br>
 
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mukesheshwar29&bg_color=0f172a&color=94a3b8&line=22d3ee&point=ffffff&area=true&area_color=1e3a8a&hide_border=true" width="100%" alt="Activity in the last 31 days" />
 
