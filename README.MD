@@ -13,14 +13,37 @@
 
 ## `> whoami`
 
-```yaml
-name: Mukkesh Kannan
-role: AI & Data Science Engineer
-focus: [AI Systems, Backend Engineering, Data, Automation]
-building: AI-powered backend systems
-interests: [LLMs, RAG, AI Agents, ML Systems, Computer Vision]
-mindset: Understand what happens underneath the abstraction
-```
+<div align="center">
+
+### 👨‍💻 Software Development Engineer
+**I design backends, build full-stack applications and dig into how systems work.**
+
+</div>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🏗️ What I Build</h3>
+      <p align="center">Backend services and REST APIs<br/>Full-stack web applications<br/>AI-powered products</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🧰 My Toolbox</h3>
+      <p align="center">Python · Java · TypeScript · C++<br/>Django · FastAPI · Spring · React<br/>PostgreSQL · MongoDB · Redis</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🧠 Core Strengths</h3>
+      <p align="center">Data Structures & Algorithms<br/>Object-Oriented Programming<br/>System Design & Databases</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🚀 How I Ship</h3>
+      <p align="center">Git & GitHub Actions<br/>Docker & Linux<br/>AWS</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><i>From idea → design → code → production</i></p>
 
 ## `> tech --stack`
 
