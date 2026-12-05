@@ -45,10 +45,9 @@ mindset: Understand what happens underneath the abstraction
 
 | Project | What it does | Built with |
 |:--|:--|:--|
-| 🛣️ **RoadWatch AI** | Road damage and waterlogging detection, RAG retrieval, geospatial analytics and citizen reporting | `PyTorch` `FastAPI` `Django` `pgvector` `React` |
-| 🌊 **FloatChat** | Natural language questions over large ARGO / NetCDF ocean datasets | `Python` `PostgreSQL` `Parquet` `LLMs` `RAG` |
-| 🧠 **AI Code Review** | Automated code analysis and review suggestions inside CI/CD | `Python` `Gemini` `GitHub Actions` |
-| 🛡️ **EduShield** | Threat detection, risk scoring and security dashboards for educational institutions | `Django` `DRF` `JWT` `PostgreSQL` |
+| 🌊 **FloatChat**<br/><sub>Conversational AI</sub> | Ocean intelligence platform that turns multi-source ocean data into actionable insights through natural language, supporting climate monitoring, ocean research and environmental decision-making | `Django` `LangChain` `Agentic RAG` `Milvus` `GeoPandas` |
+| 🕵️ **VigilX**<br/><sub>Conversational Crime Intelligence AI</sub> | Enterprise-grade system using LLMs, RAG and semantic search for natural language crime investigation, evidence-based reasoning and investigative decision support | `FastAPI` `Django REST Framework` `LangGraph` `PostgreSQL` `Neo4j` |
+| 🛣️ **RoadWatch AI**<br/><sub>Civic Infrastructure Intelligence</sub> | Analyzes road images to identify potholes, road damage and waterlogging, supporting faster, data-driven maintenance decisions | `React.js` `FastAPI` `PostgreSQL` `YOLOv8` `SegFormer` `OpenCV` `LangChain` `pgvector` |
 
 ## `> git stats`
 
